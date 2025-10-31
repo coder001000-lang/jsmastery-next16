@@ -23,6 +23,7 @@ const BookingSchema = new Schema<Booking>(
 );
 
 // Index for faster lookups by event
+// Index for faster lookups by event
 BookingSchema.index({ eventId: 1 });
 
 // Pre-save: ensure referenced Event exists; validate email format (schema-level) again defensively
